@@ -1,46 +1,43 @@
-# VEC LoanTrack — CEO demo script
+# EstateFlow · client demonstration guide
 
-**Audience:** Dr. Uzoma Nwazuoke, CEO, Victory Empowerment Centre  
-**Product:** VEC LoanTrack  
-**Demo date:** Tuesday, December 1, 2026  
+**Audience:** Samuel Ogoro  
+**Product:** EstateFlow — Property, Asset & Consultancy Management  
 **Duration:** 8–10 minutes
 
-> All people, branches, transactions, amounts, and performance figures in this demonstration are fictional. VEC LoanTrack complements existing collection channels; it does not process or verify real payments.
+All names, values, documents and business activity shown here are fictional sample data. The demonstration operates locally in this browser; no connected service is involved.
 
-## 1. Start with the portfolio (1 minute)
+## 1. Open with the business overview
 
-Open Overview. Point out active members, active loans, received repayments, outstanding balance, due-today accounts, overdue accounts, and collection rate. Explain that these are calculated from the demo accounts and confirmed receipts shown in the app.
+Start at Overview. Review property count and illustrative portfolio value, asset register, active clients, consultancy projects, income records, open invoices, inspections and maintenance work. Point out the occupancy chart and monthly income/expense trend.
 
-Change the branch selector to **Gbagada**, then **Sagamu**, and return to **All branches** to show how the overview follows a branch manager’s view.
+## 2. Follow a client relationship
 
-## 2. Show collection activity (1 minute)
+Open **Clients** and search for Samuel Ogoro or another example. Show the relationship category, location, assigned manager, contact details and notes. Open the client record for a closer look, then add a fictional client to show local record creation.
 
-Use the collection performance chart and repayment status chart to orient the audience. Scroll to Branch performance and compare sample expected and received collections. Select a branch row to scope the workspace to that location.
+## 3. Explore the portfolio and assets
 
-## 3. Follow an installment (2 minutes)
+Open **Properties**, switch between table and image grid, then inspect a property record for valuation, status, ownership and notes. Explain that imagery and values are illustrative. Open **Assets** to show equipment records, assigned property references and condition tracking.
 
-Open **Repayment Tracker**. Use the status shortcuts to move through Due Today, Overdue, and Awaiting Verification. Search a member or loan reference and show the branch, product, installment, due date, balance, and assigned officer together.
+## 4. Connect property operations
 
-Open **Amina Yusuf** or another member record. Show the branch, loan group, current balance, and loan account. Open the loan reference to show the installment overview and payment history.
+Open **Inspections** and review scheduled, completed and follow-up visits. Open a report preview and use Print for the browser’s print dialog. Go to **Maintenance**, update a work order status, and add a maintenance record with a contractor, estimate, and due date.
 
-## 4. Simulate a collection review (2 minutes)
+## 5. Show consultancy delivery
 
-Choose **Record payment**. Select a sample loan, enter a modest amount, choose a channel such as USSD or VEC POS, and submit. Explain that this is a record for branch review only and does not contact a payment provider.
+Open **Consultancy Projects** for the stage board. Select a project for its client, budget, status, and timeline notes. Add or edit a project to demonstrate the record workflow.
 
-Open **Payments** and verify the new record. Return to the tracker or dashboard and show that the confirmed amount changes the received figure and balance. If helpful, record another sample and reject it to show the separate review outcome.
+## 6. Review finance and documents
 
-## 5. Add a member or loan (1 minute)
+Open **Financials** for the sample invoice and income/expense records. Use a CSV export to demonstrate sharing a report. Open **Documents** to preview illustrative document records. No actual payment, file hosting or cloud storage occurs.
 
-Open **Members → Add member** and create a clearly fictional demo member. Point out that the record is immediately available in the browser workspace. Optionally add a sample loan account to show product, installment, frequency, and next due date capture.
+## 7. Close with reporting and activity
 
-## 6. Close on operations and reporting (1 minute)
-
-Open **Reminders** to show follow-ups, officer assignment, rescheduling, notes, and completion. Open **Reports** for branch comparison, overdue accounts, loan product performance, and CSV export. Activity Logs records actions carried out in the current demo session.
+Visit **Reports & Analytics** for portfolio and operating summaries, then **Activity Centre** for workspace changes. Use the top search to find a client, property, asset, project or document across the sample records.
 
 ## Presenter notes
 
-- Keep the **DEMO MODE** indicator visible and call sample figures fictional.
-- Use the date picker to move across dates and demonstrate due-today and overdue statuses.
-- Awaiting-verification records are excluded from confirmed repayment totals.
-- Browser local storage preserves changes on this device; **Settings → Reset demo data** restores the sample dataset.
-- This is a frontend concept. Authentication, permissions enforcement, integrations, production data, audit controls, and server persistence are not included.
+- Keep the **DEMO MODE** indicator visible and describe values as fictional.
+- Use **Quick actions** from Overview to begin creating records in each module.
+- Status updates, additions, edits and deletions are saved to this browser’s local storage.
+- Restore the initial sample workspace in **Settings → Reset demo workspace**.
+- This is a frontend concept, not a production system with authentication, access controls, audit guarantees, integrations or server persistence.

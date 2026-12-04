@@ -1,38 +1,37 @@
-# VEC LoanTrack
+# EstateFlow
 
-A frontend-only, interactive demonstration of a branch-based member, loan, and repayment management workspace for Victory Empowerment Centre.
+EstateFlow is a frontend-only interactive demonstration for property, asset and consultancy management. The fictional workspace brings client relationships, property records, asset registers, inspections, maintenance, consulting projects, financial activity, documents and reporting together in one responsive interface.
 
-## Demo safety and data
+## Demo scope
 
-This project uses fictional member identities and sample financial figures. It does not include a backend, API, database, authentication provider, payment gateway, banking integration, or messaging service. Payment recording, verification, rejection, reminders, and reports are simulated in browser state. Confirmed demo payments update sample loan balances; awaiting verification payments do not. Changes persist in this browser using `localStorage`.
+All records and values are fictional. Forms, status changes, notifications, reports, CSV exports and activity entries run in the browser. Changes persist in `localStorage` on the current device. No backend, database, authentication service, cloud document storage, email/SMS service, accounting integration or payment gateway is connected.
 
-The default business demo date is **December 1, 2026**, intended for the **Africa/Lagos** timezone. Use the date picker to show due-date status changes. Reset sample state from **Settings → Reset demo data**.
+Property portfolio photographs are illustrative remote Unsplash images. The rest of the demo works without API keys or environment variables.
 
-## Run locally
+## Local development
 
 ```sh
 npm install
 npm run dev
 ```
 
-Create a production build with:
+Create and preview the production bundle:
 
 ```sh
 npm run build
+npm run preview
 ```
-
-Preview the built site using `npm run preview`.
 
 ## Deploy to Vercel
 
-Import this repository into Vercel and keep the detected Vite defaults:
+Import this repository into Vercel and use the standard Vite settings:
 
 - Build command: `npm run build`
 - Output directory: `dist`
 - Install command: `npm install`
 
-`vercel.json` includes an SPA rewrite to `index.html` for browser routes. No environment variables or server-side services are required.
+`vercel.json` rewrites app routes to `index.html` for client-side navigation. There are no backend requirements or secrets.
 
-## Technology
+## Reset demo records
 
-React, TypeScript, Vite, Tailwind CSS, Lucide React, Recharts, and React Router DOM.
+Open **Settings → Reset demo workspace**. A confirmation restores the fictional sample records in this browser.
